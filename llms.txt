@@ -12,7 +12,7 @@ Soumya Gupta leads computer vision and generative AI work for Uber Eats, owning 
 - Conference talks: AI Engineer World's Fair 2026, AI DevCraft, NeurIPS 2025 Women in Machine Learning Workshop (poster: "Auto-Prompt-Tuner: A Framework for Meta-LLM Driven Prompt Optimization," San Diego; also a reviewer for the workshop), NeurIPS 2019 (poster, Vancouver), DeveloperWeek 2027
 
 ## Pages
-- [Full profile, experience, patents, publications, speaking & press](https://guptasoumya12.github.io/)
+- [Full profile, experience, patents, publications, speaking & press](https://soumyagupta.dev/)
 
 ## Links
 - LinkedIn: https://www.linkedin.com/in/guptasoumya12/
